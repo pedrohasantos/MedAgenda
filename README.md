@@ -24,7 +24,7 @@ Aplicativo mobile para agendamento de consultas em clínicas e consultórios, co
 ## 2. Instalação
 
 ```bash
-git clone <URL-DO-REPOSITORIO>
+git clone https://github.com/pedrohasantos/MedAgenda
 cd MedAgenda
 npm install
 ```
